@@ -1,5 +1,14 @@
 # Article - Hyenas
+
 ![Image of baby Hyena](https://github.com/chetrypranab/Writing-Repo/blob/main/hyena%20cub.jpg)
+
+## Table of Contents
+1. [Master Hunters](#Master-Hunters)
+1. [Specialized Killers](#Specialized-Killers)
+1. [Female Led World](#Female-led-World)
+1. [Evolution](#Evolution)
+1. [Digestive system](#Digestive-System)
+1. [Some facts you probably didn’t know about Hyenas](#Some-facts-you-probably-didn’t-know-about-Hyenas)
 
 ## Master Hunters
 Hyenas are very proficient masters of hunting. They do not kill their prey directly. They first chase their prey to exhaustion and when the prey is too tired to defend itself, it is captured and eaten alive. Now while this may sound disturbing to some people but the speedy disembowelment of prey means the death comes sooner than with the methods employed by other predators like suffocation and is an efficient means of eating which lessens the probability of the kill being lost to another predator
@@ -21,6 +30,9 @@ Hyenas also have excellent and strong digestive system. They have strong jaws an
 * A recent study shows a captive pair of hyenas performed better at problem solving and social cooperation than chimpanzees. What’s more amazing is that, 
   the hyenas solved all the problems in silence, using only non-verbal signals for communications.
 * The female spotted hyenas have a pseudo-penis which is basically an elongated clitoris. This pseudo-penis can range up to seven inches long.
+
+### If you have any queries feel free to contact me at my email id:
+[cpranab174@gmail.com](mailto:cpranab174@gmail.com)
 
 
 
